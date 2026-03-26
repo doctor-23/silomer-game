@@ -1,0 +1,23 @@
+﻿:root {
+  color-scheme: dark;
+  font-family: Roboto, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Arial, 'Noto Sans',
+    'Liberation Sans', sans-serif;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+button {
+  font: inherit;
+}
+
+
+* {
+  box-sizing: border-box;
+}
+
+
